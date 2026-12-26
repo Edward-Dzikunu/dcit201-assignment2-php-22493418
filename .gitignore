@@ -1,0 +1,15 @@
+# PHP configuration
+.phpunit.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
